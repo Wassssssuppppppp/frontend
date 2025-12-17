@@ -1,0 +1,39 @@
+.dashboard-container {
+  max-width: 600px;
+  margin: 0; 
+  padding: 20px;
+  text-align: left;
+  width: 100%;
+}
+
+.card-grid {
+  display: flex;
+  justify-content: flex-end;
+  gap: 50px;
+  width: 100%;
+  box-sizing: border-box;
+  flex-wrap: wrap;
+}
+
+
+h2 {
+  margin-bottom: 30px;
+}
+
+.card-button {
+  background-color: #fda22a;
+  color: white;
+  border-radius: 8px;
+  padding: 10px 20px;
+  cursor: pointer;
+  user-select: none;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  transition: background-color 0.3s ease;
+  font-size: 1.2rem;
+  min-width: 150px; 
+  text-align: center; 
+}
+
+.card-button:hover {
+  background-color: #cc6600;
+}

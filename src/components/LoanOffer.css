@@ -1,0 +1,38 @@
+
+.loan-offer {
+    background-color: #FFB100; 
+    padding: 50px 0;
+    text-align: center;
+  }
+  
+  .loan-offer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  .loan-offer h1 {
+    font-size: 32px;
+    color: white;
+    margin-bottom: 20px;
+  }
+  
+  .loan-offer p {
+    font-size: 18px;
+    color: white;
+    margin-bottom: 30px;
+  }
+  
+  .loan-button {
+    background-color: #000000; 
+    color: white;
+    padding: 15px 30px;
+    font-size: 18px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+  }
+  
+  .loan-button:hover {
+    background-color: #444; 
+  }
+  

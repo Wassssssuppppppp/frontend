@@ -1,0 +1,42 @@
+.rejections-container {
+  padding: 20px;
+}
+
+.rejections-card-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center; 
+  gap: 20px;
+  padding: 20px 0;
+}
+
+.rejection-card {
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 16px;
+  width: 280px; 
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: 0.3s;
+  text-align: left;
+}
+
+.rejection-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.rejection-card h3 {
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+.rejection-card p {
+  margin: 6px 0;
+}
+
+.error {
+  color: red;
+  text-align: center;
+  margin-top: 10px;
+}

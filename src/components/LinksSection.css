@@ -1,0 +1,33 @@
+
+.links-container {
+  background-color: #fff;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin-top: 40px;
+  width: 96%; 
+  margin: 0 auto; 
+}
+
+.links-container h3 {
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 20px;
+  text-align: center; 
+}
+
+.links-container p {
+  font-size: 16px;
+  color: #333;
+  margin: 10px 0;
+  text-align: left; 
+}
+
+.links-container a {
+  color: #ffb703; 
+  text-decoration: none;
+}
+
+.links-container a:hover {
+  text-decoration: underline;
+}

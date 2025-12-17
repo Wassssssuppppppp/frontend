@@ -1,0 +1,58 @@
+.disclosure-container {
+    max-width: 1000px;
+    margin: 60px auto;
+    padding: 0 20px;
+    text-align: center;
+  }
+  
+  .disclosure-title {
+    font-size: 24px; 
+    font-weight: bold;
+  }
+  
+  .disclosure-subtitle {
+    font-size: 14px; 
+    margin: 10px 0 20px;
+  }
+  
+  .disclosure-button {
+    background-color: white;
+    border: 2px solid #ffb703;
+    color: #333;
+    padding: 8px 20px; 
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-bottom: 30px;
+  }
+  
+  .disclosure-grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    text-align: left;
+    flex-wrap: wrap;
+  }
+  
+  .disclosure-column {
+    flex: 1 1 400px;
+    font-size: 13.5px; 
+    padding-left: 80px; 
+  }
+  
+  .disclosure-column p {
+    margin-bottom: 12px;
+    line-height: 1.4;
+  }
+  
+  .disclosure-column a {
+    color: #f59e0b;
+    text-decoration: none;
+    font-size: 13.5px;
+  }
+  
+  .disclosure-column a:hover {
+    text-decoration: underline;
+  }
+  

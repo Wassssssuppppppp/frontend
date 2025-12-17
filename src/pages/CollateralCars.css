@@ -1,0 +1,53 @@
+.collateral-container {
+  padding: 20px;
+}
+
+.car-card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  padding: 20px 0;
+}
+
+.car-card {
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.car-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.car-card h3 {
+  margin-top: 0;
+}
+
+.car-card p {
+  margin: 8px 0;
+}
+
+.car-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 12px;
+}
+
+.car-actions button {
+  background-color: #a3a29f;
+  border: none;
+  border-radius: 4px;
+  padding: 6px 12px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.car-actions button:hover {
+  background-color: #e68a00;
+}

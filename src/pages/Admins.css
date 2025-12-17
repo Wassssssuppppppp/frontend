@@ -1,0 +1,135 @@
+.admins-wrapper {
+  padding: 20px;
+  max-width: 900px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+.admins-centered-title {
+  text-align: center;
+  font-size: 24px;
+  margin-bottom: 20px;
+  font-weight: 700;
+  color: #333;
+}
+
+.admins-error {
+  color: red;
+  text-align: center;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.admins-form-toggle-wrapper {
+  text-align: right;
+  margin-bottom: 30px;
+}
+
+.admins-btn-toggle-form {
+  background-color: #999897;
+  color: white;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 5px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.3s ease;
+}
+
+.admins-btn-toggle-form:hover {
+  background-color: #b36100;
+}
+
+.admins-admin-form {
+  margin-bottom: 50px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+}
+
+.admins-admin-form input {
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+  width: 220px;
+  box-sizing: border-box;
+  transition: border-color 0.3s ease;
+}
+
+.admins-admin-form input:focus {
+  border-color: #e7e7e7;
+  outline: none;
+}
+
+.admins-btn-submit {
+  background-color: #9e9e9e;
+  border: none;
+  padding: 10px 24px;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  min-width: 120px;
+  transition: background-color 0.3s ease;
+}
+
+.admins-btn-submit:hover {
+  background-color: #929292;
+}
+
+.admins-grid {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)) !important;
+  gap: 130px !important;
+  justify-content: center !important;
+  max-width: 800px !important;
+  margin: 0 auto !important;
+}
+
+.admin-card {
+  background: #ffffff !important;
+  border-radius: 8px !important;
+  padding: 15px 18px !important;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08) !important;
+  font-size: 16px !important;
+  color: #333 !important;
+  min-width: 200px !important;
+  max-width: 300px !important;
+  box-sizing: border-box !important;
+  margin: 0 auto !important;
+  display: flex;
+  flex-direction: column;
+}
+
+.admin-card p {
+  margin: 6px 0;
+}
+
+.admins-card-actions {
+  margin-top: auto;
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.admins-btn-delete,
+.admins-btn-edit {
+  background-color: #a3a3a3;
+  border: none;
+  padding: 6px 16px;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  transition: background-color 0.3s ease;
+}
+
+.admins-btn-delete:hover,
+.admins-btn-edit:hover {
+  background-color: #fd9c2d;
+}

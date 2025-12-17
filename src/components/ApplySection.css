@@ -1,0 +1,260 @@
+.apply-section-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh; 
+  background-color: #fff;
+  padding: 10px 0; 
+  box-sizing: border-box;
+}
+
+  
+  .apply-section {
+    width: 860px; 
+    padding: 30px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .apply-header {
+    text-align: center;
+    margin-bottom: 30px;
+  }
+  
+  .apply-header h2 {
+    font-size: 28px;
+    font-weight: bold;
+    color: #ffb703;
+  }
+  
+  .apply-header p {
+    font-size: 18px;
+    color: #333;
+  }
+  
+  .apply-options {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 20px;
+  }
+  
+  .apply-option {
+    text-align: center;
+  }
+  
+  .apply-option img {
+    width: 50px;
+    height: 50px;
+    margin-bottom: 10px;
+  }
+  
+  .apply-slider {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+  }
+  
+  .slider {
+    width: 80%;
+  }
+  
+  .apply-amount {
+    font-size: 18px;
+    font-weight: bold;
+  }
+  
+  .apply-details {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+  }
+  
+  .apply-input {
+    margin-bottom: 15px;
+  }
+  
+  .apply-input input {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+  
+  .apply-checkbox {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+  }
+  
+  .apply-checkbox input {
+    margin-right: 10px;
+  }
+  
+  .apply-button {
+    width: 100%;
+    padding: 12px;
+    font-size: 18px;
+    background-color: #ffb703;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  .apply-button:hover {
+    background-color: #e6a700;
+  }
+  
+  .apply-disclaimer a {
+    color: #ffb703; 
+    text-decoration: underline; 
+    cursor: pointer;
+  }
+  
+  .apply-disclaimer a:hover {
+    color: #e67e00; 
+  }
+  .yellow-link {
+    color: #ffb703;
+    text-decoration: underline;
+  }
+  
+  .yellow-link:hover {
+    color: #d98e00; 
+  }
+  
+    
+  .apply-slider {
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    margin-bottom: 20px;
+    position: relative;
+  }
+  
+  .slider {
+    -webkit-appearance: none;
+    width: 100%;
+    height: 8px; 
+    background: #d3d3d3;
+    border-radius: 5px;
+    outline: none;
+    transition: background 0.3s ease;
+    background: linear-gradient(to right, #ffb703 0%, #ffb703 50%, #d3d3d3 50%, #d3d3d3 100%); /* Оранжевая и серая половины */
+  }
+  
+  .slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: #333; 
+    cursor: pointer;
+  }
+  
+  .slider::-moz-range-thumb {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: #333; 
+    cursor: pointer;
+  }
+  
+  .apply-amount {
+    font-size: 18px;
+    font-weight: bold;
+    position: absolute;
+    top: -25px; 
+    right: 0; 
+    transform: translateX(0); 
+  }
+  
+  .apply-amount span {
+    display: inline-flex;
+    align-items: center;
+  }
+  
+  .apply-info {
+  margin-top: 20px;
+  font-size: 16px;
+  color: #333;
+}
+
+.phone-number {
+  font-size: 24px;
+  font-weight: bold;
+  color: black;
+  margin-top: 10px;
+  display: block; 
+  text-align: center; 
+}
+
+  .apply-buttons button {
+  background-color: #ffb703;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 12px 24px;
+  margin-bottom: 20px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.apply-buttons button:hover {
+  background-color: #e6a700;
+}
+.apply-select-wrapper {
+  margin-top: 15px;
+  display: flex;
+  flex-direction: column;
+  font-size: 16px;
+  color: #333;
+}
+
+.apply-select-wrapper label {
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.apply-select {
+  padding: 10px 14px;
+  font-size: 16px;
+  border: 1.5px solid #ccc;
+  border-radius: 6px;
+  background-color: white;
+  transition: border-color 0.3s ease;
+  cursor: pointer;
+  width: 150px; 
+}
+
+.apply-select:hover {
+  border-color: #ffb703;
+}
+
+.apply-select:focus {
+  outline: none;
+  border-color: #ffb703;
+  box-shadow: 0 0 5px rgba(255, 183, 3, 0.6);
+}
+.interest-note {
+  margin-top: 8px;
+  font-size: 14px;
+  color: #555;
+  line-height: 1.4;
+  max-width: 1100px;
+}
+.yellow-link {
+  color: #ffb703;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.yellow-link:hover {
+  color: #d98e00;
+}

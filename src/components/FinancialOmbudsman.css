@@ -1,0 +1,35 @@
+
+.financial-ombudsman-container {
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    width: 96%; 
+    margin: 0 auto; 
+    margin-top: 40px; 
+  }
+  
+  
+  .financial-ombudsman-container h3 {
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 20px;
+    text-align: center; 
+  }
+  
+  .financial-ombudsman-container p {
+    font-size: 16px;
+    color: #333;
+    margin: 20px 0;
+    text-align: left; 
+  }
+  
+  .financial-ombudsman-container a {
+    color: #ffb703;
+    text-decoration: none;
+  }
+  
+  .financial-ombudsman-container a:hover {
+    text-decoration: underline;
+  }
+  

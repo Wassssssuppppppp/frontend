@@ -1,0 +1,90 @@
+.accessibility-bar {
+    position: fixed;
+    top: 10px;
+    right: 10px;
+    z-index: 1000;
+    background-color: #fff;
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+  }
+  
+  .accessibility-toggle {
+    background-color: #ffb703;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    cursor: pointer;
+    display: block;
+    margin: auto;
+  }
+  
+  .accessibility-toggle:hover {
+    background-color: #e6a700;
+  }
+  
+  .accessibility-settings {
+    margin-top: 20px;
+    display: none;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .accessibility-settings.active {
+    display: block;
+  }
+  
+  .settings-section {
+    margin-bottom: 15px;
+  }
+  
+  .settings-section h4 {
+    margin-bottom: 10px;
+  }
+  
+  button {
+    padding: 10px;
+    margin-right: 10px;
+    cursor: pointer;
+    font-size: 14px;
+    border: none;
+    border-radius: 5px;
+  }
+  
+  button:hover {
+    background-color: #e6a700;
+  }
+  
+  button:focus {
+    outline: none;
+  }
+  
+  /* Черно-белый режим */
+  body.bw-mode {
+    filter: grayscale(100%);
+  }
+  
+  body.bw-mode img {
+    filter: grayscale(100%);
+  }
+  
+  body.accessibility-mode {
+    font-size: 18px !important;
+    line-height: 1.6 !important;
+  }
+  
+  body.accessibility-mode h1,
+  body.accessibility-mode h2,
+  body.accessibility-mode h3,
+  body.accessibility-mode p,
+  body.accessibility-mode li {
+    font-size: 20px !important;
+  }
+  
+  body.accessibility-mode a {
+    font-size: 20px !important;
+  }
+  

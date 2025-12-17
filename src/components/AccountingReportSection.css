@@ -1,0 +1,70 @@
+/* Стили для контейнера с бухгалтерской отчетностью */
+.accounting-report-container {
+    padding: 40px;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-top: 40px;
+  }
+  
+  /* Заголовок секции */
+  .accounting-report-container h2 {
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 40px;
+  }
+  
+  /* Сетка для бухгалтерской отчетности */
+  .accounting-report-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 колонки */
+    gap: 80px; /* Отступы между блоками */
+    padding: 20px;
+  }
+  
+  /* Стиль каждого блока документа как кнопка */
+  .accounting-report-item {
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    width: 100%; /* Блоки заполняют доступное пространство */
+    min-height: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+  
+  /* Эффект при наведении */
+  .accounting-report-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+    background-color: #ffa813; /* Цвет блока при наведении */
+  }
+  
+  /* Стиль для ссылки-кнопки */
+  .accounting-report-button {
+    font-size: 16px;
+    color: #000;
+    text-decoration: none;
+    font-weight: bold;
+    display: block; /* Делаем ссылку блочной для растяжения */
+    width: 100%;
+    height: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    text-align: center;
+    background-color: transparent;
+    transition: background-color 0.3s ease;
+  }
+  
+  /* Эффект при наведении на кнопку */
+  .accounting-report-button:hover {
+    background-color: #ffa813;
+  }
+  

@@ -1,0 +1,74 @@
+.borrower-info-page {
+  padding: 40px;
+  font-family: Arial, sans-serif;
+}
+
+.borrower-info-page h1 {
+  font-size: 36px;
+  text-align: left; 
+  margin-left: 750px;  
+}
+
+.back-to-home {
+  text-align: left;  
+  margin-left: 750px;  
+  margin-bottom: 100px;
+}
+
+.back-to-home a {
+  font-size: 16px;
+  color: #f59e0b;
+  text-decoration: none;
+}
+
+.back-to-home a:hover {
+  text-decoration: underline;
+}
+
+.borrower-documents {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.document-item {
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.document-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+.document-preview {
+  margin-bottom: 10px;
+}
+
+.document-preview img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.document-title {
+  font-size: 16px;
+  font-weight: bold;
+  color: #333;
+  margin: 15px;
+}
+
+.document-title a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.document-title a:hover {
+  text-decoration: underline;
+}

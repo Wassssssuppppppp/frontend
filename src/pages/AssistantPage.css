@@ -1,0 +1,109 @@
+.assistant-container {
+  padding: 20px;
+  max-width: 1000px;   
+  margin: 0 auto;    
+}
+
+.assistant-card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); 
+  gap: 25px;  
+  padding: 30px 0;
+  justify-content: center; 
+  justify-items: center;  
+}
+
+.assistant-card {
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: 0.3s;
+  width: 100%;  
+  max-width: 300px; 
+  box-sizing: border-box;
+  text-align: left;
+}
+
+.assistant-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.assistant-card h3 {
+  margin-top: 0;
+}
+
+.assistant-card p {
+  margin: 8px 0;
+}
+
+.assistant-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 12px;
+  gap: 10px;
+}
+
+.assistant-actions button {
+  background-color: #a3a29f;
+  border: none;
+  border-radius: 4px;
+  padding: 6px 12px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.assistant-actions button:hover {
+  background-color: #e68a00;
+}
+
+.form-card input,
+.form-card select {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 6px;
+  box-sizing: border-box;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+.assistant-form-horizontal {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.assistant-form-horizontal input,
+.assistant-form-horizontal select {
+  padding: 6px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  min-width: 150px;
+  box-sizing: border-box;
+}
+
+.assistant-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.assistant-actions button {
+  background-color: #a3a29f;
+  border: none;
+  border-radius: 4px;
+  padding: 6px 12px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.assistant-actions button:hover {
+  background-color: #e68a00;
+}
